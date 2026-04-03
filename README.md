@@ -1,16 +1,70 @@
-# React + Vite
+🎓 React Student Scoreboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A React-based Student Scoreboard application that allows users to manage student data, update scores, and view pass/fail status dynamically.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+🚀 Features
 
-## React Compiler
+- 📋 View list of students and their scores
+- ✏️ Update student scores in real-time
+- ➕ Add new students using a form
+- ✅ Pass/Fail status based on marks
+- 🎨 Clean UI using pure CSS
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+🧩 Technologies Used
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React (with Vite)
+- JavaScript (JSX)
+- CSS (Pure CSS)
+
+---
+
+📂 Project Structure
+
+src/
+│── App.jsx
+│── App.css
+
+---
+
+⚙️ Installation & Setup
+
+1. Clone the repository:
+   git clone https://github.com/YOUR_USERNAME/react-student-scoreboard.git
+
+2. Navigate to project folder:
+   cd react-student-scoreboard
+
+3. Install dependencies:
+   npm install
+
+4. Run the app:
+   npm run dev
+
+---
+
+📊 Pass/Fail Criteria
+
+- Pass ✅ → Score ≥ 40
+- Fail ❌ → Score < 40
+
+---
+
+🎯 Assignment Info
+
+This project is created as part of Web Development II Lab Assignment.
+
+---
+
+🙌 Author
+
+- Shivam
+
+---
+
+⭐ Show Your Support
+
+If you like this project, give it a ⭐ on GitHub!
