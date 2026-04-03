@@ -33,7 +33,7 @@ src/
 ⚙️ Installation & Setup
 
 1. Clone the repository:
-   git clone https://github.com/YOUR_USERNAME/react-student-scoreboard.git
+   git clone https://github.com/shivam404x/react-student-scoreboard.git
 
 2. Navigate to project folder:
    cd react-student-scoreboard
