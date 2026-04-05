@@ -56,7 +56,7 @@ export default function App() {
         <div className="line"></div>
       </div>
 
-      {/* 🔥 NEW FORM HEADER */}
+      {/*  NEW FORM HEADER */}
       <div className="form-header">
         <div className="left">
           <span className="circle"></span>
