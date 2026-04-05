@@ -10,7 +10,7 @@ body {
   padding: 20px;
 }
 
-/* 🔥 HEADER */
+/*  HEADER */
 .main-header {
   margin-bottom: 20px;
 }
@@ -54,7 +54,7 @@ h1 span {
   text-shadow: 0 0 6px #00f5d4;
 }
 
-/* 🔥 LINE FIXED (important) */
+/*  LINE FIXED (important) */
 .line {
   margin-top: 6px;
   height: 3px;          
@@ -63,7 +63,7 @@ h1 span {
   box-shadow: 0 0 6px #00f5d4;
 }
 
-/* 🔥 FORM HEADER (missing tha) */
+/*  FORM HEADER (missing tha) */
 .form-header {
   display: flex;
   justify-content: space-between;
